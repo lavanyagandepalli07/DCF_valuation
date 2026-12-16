@@ -6,7 +6,7 @@ Interactive discounted cash flow valuation app. Python FastAPI backend, served w
 
 ```powershell
 python -m pip install -r requirements.txt
-python -m uvicorn api:app --reload
+python -m uvicorn app:app --reload
 ```
 Open http://127.0.0.1:8000.
 
@@ -21,3 +21,4 @@ Alternatively, install the Vercel CLI and run `vercel` from this folder, then `v
 ## Inputs and model
 
 Percentages are entered as percent points (25 = 25%). Financial values (revenue, cash, debt and shares) use the selected unit. The model forecasts FCFF from EBIT, cash taxes, D&A, capital expenditure, and incremental working capital; discounts forecast cash flows at WACC; calculates terminal value with Gordon growth; and bridges enterprise value to equity value.
+
